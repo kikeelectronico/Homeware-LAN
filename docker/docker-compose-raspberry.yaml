@@ -111,9 +111,7 @@ services:
 
   # nginx reverse proxy
   nginx-proxy:
-    image: nginxproxy/nginx-proxy:1.11
-    environment:
-      - ENABLE_HTTP2=false
+    image: nginxproxy/nginx-proxy:1.11.8
     restart: always
     ports:
       - "80:80"
@@ -126,7 +124,7 @@ services:
 
   # certificate helper
   acme-companion:
-    image: nginxproxy/acme-companion:2.8.2
+    image: nginxproxy/acme-companion:2.8.3
     restart: always
     environment:
       - DEFAULT_EMAIL=${EMAIL}
