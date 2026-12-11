@@ -1,5 +1,5 @@
 paho-mqtt==2.2.0
-uvicorn==0.55.0
+uvicorn==0.56.0
 fastapi==0.165.1
 python-dateutil==4.0.0
 requests==2.34.2
